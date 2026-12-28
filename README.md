@@ -13,7 +13,7 @@ Simple Design은 코드 품질을 높이는 두 가지 원칙이다. 가독성�
 - [Simple Design 개론 3강 - Less is more](https://inf.run/y4V8f)
 
 ## 심플 디자인 책
-출판 예정
+- [교보문고에서 『심플 디자인』 보기](https://product.kyobobook.co.kr/detail/S000220446896)
 
 ## AI를 위한 가이드라인
 
