@@ -1,6 +1,4 @@
-# Simple Design for Coding Agents
-
-Apply these guidelines in any programming language or framework. When refactoring, remove duplication and reduce the number of elements in the code.
+# Simple Design Common Guidelines
 
 ## General Principles
 
